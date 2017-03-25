@@ -11,7 +11,7 @@
 	
 }).show();
 ```
-Tham khảo : http://pages.revox.io/dashboard/2.2.0/docs/partials/notification.html
+> Tham khảo : http://pages.revox.io/dashboard/2.2.0/docs/partials/notification.html
 
 ### Sử dụng sweetalert : 
 
@@ -48,4 +48,4 @@ swal({title: "Error!", text: "Here's my error message!", type: "error", confirmB
 
 ```
 
-Tham khảo : http://t4t5.github.io/sweetalert/
+> Tham khảo : http://t4t5.github.io/sweetalert/
